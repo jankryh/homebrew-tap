@@ -1,6 +1,6 @@
 cask "kofein" do
-  version "1.6.1"
-  sha256 "2a314e79d8dc3a3b812ba1c545b5c7e053b2d23cae5c391cc1ef0bc8f203e965"
+  version "1.6.2"
+  sha256 "9efdc137d50c3a59ebd2a2619af7c0058ef29ca2ea751c18edc322fd4ff42dbe"
 
   url "https://github.com/jankryh/kofein/releases/download/v#{version}/Kofein-#{version}.zip"
   name "Kofein"
