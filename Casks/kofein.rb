@@ -4,7 +4,7 @@ cask "kofein" do
 
   url "https://github.com/jankryh/kofein/releases/download/v#{version}/Kofein-#{version}.zip"
   name "Kofein"
-  desc "Menu bar app that keeps your Mac awake, including with the lid closed"
+  desc "Keep-awake menu bar utility with a safe closed-lid mode"
   homepage "https://github.com/jankryh/kofein"
 
   livecheck do
@@ -14,7 +14,7 @@ cask "kofein" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Kofein.app"
   binary "#{appdir}/Kofein.app/Contents/Resources/kofein"
