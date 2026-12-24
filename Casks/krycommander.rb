@@ -1,6 +1,6 @@
 cask "krycommander" do
-  version "1.1.0"
-  sha256 "e1bdf68c3dced9138ca7fd78dd986383477b4bf211e41d6adf0494f7599307b0"
+  version "1.2.0"
+  sha256 "7c508abe7eb4715b6c404c4abbb3225768c910da938f9ba5bfe35d1e3eb35ab6"
 
   url "https://github.com/jankryh/krycommander/releases/download/v#{version}/KryCommander-#{version}.dmg"
   name "KryCommander"
@@ -13,7 +13,8 @@ cask "krycommander" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :sonoma
+  auto_updates true
+  depends_on macos: :tahoe
 
   app "KryCommander.app"
 
