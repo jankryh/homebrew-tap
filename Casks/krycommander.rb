@@ -1,6 +1,6 @@
 cask "krycommander" do
-  version "1.4.0"
-  sha256 "6ee86cef5023fdc5e03f3a20158270dfa7dc20ec62abf75e3da15298c309d470"
+  version "1.5.0"
+  sha256 "1b25c73f2ddac575507ad6faa1c224cc48916dd1e5492a58df4674d03910fb7f"
 
   url "https://github.com/jankryh/krycommander/releases/download/v#{version}/KryCommander-#{version}.dmg"
   name "KryCommander"
